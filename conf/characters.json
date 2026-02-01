@@ -1,0 +1,68 @@
+{
+  "characters": [
+    {
+      "name": "qiangpao",
+      "profession": "qiangpao",
+      "move_speed": 166,
+      "action_points": 1,
+      "position_x": 1080,
+      "position_y": 1138
+    },
+    {
+      "name": "qigong",
+      "profession": "qigong",
+      "move_speed": 177,
+      "action_points": 1,
+      "position_x": 1080,
+      "position_y": 1138
+    },
+    {
+      "name": "jianhun",
+      "profession": "jianhun",
+      "move_speed": 206,
+      "action_points": 1,
+      "position_x": 1080,
+      "position_y": 1138
+    },
+    {
+      "name": "manyou",
+      "profession": "manyou",
+      "move_speed": 261,
+      "action_points": 1,
+      "position_x": 1080,
+      "position_y": 1138
+    },
+    {
+      "name": "hongyan",
+      "profession": "hongyan",
+      "move_speed": 286,
+      "action_points": 1,
+      "position_x": 1080,
+      "position_y": 1138
+    },
+    {
+      "name": "siling",
+      "profession": "siling",
+      "move_speed": 165.5,
+      "action_points": 1,
+      "position_x": 1080,
+      "position_y": 1138
+    },
+    {
+      "name": "zhaohuan2",
+      "profession": "zhaohuan2",
+      "move_speed": 146,
+      "action_points": 1,
+      "position_x": 1080,
+      "position_y": 1138
+    },
+    {
+      "name": "naima",
+      "profession": "naima",
+      "move_speed": 166,
+      "action_points": 1,
+      "position_x": 1080,
+      "position_y": 1138
+    }
+  ]
+}
